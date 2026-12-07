@@ -27,3 +27,6 @@ Authentication is not authorization. Predictable, sequential object IDs with no 
 
 - OWASP Foundation — OWASP Juice Shop: https://github.com/juice-shop/juice-shop
 - PortSwigger — Burp Suite documentation: https://portswigger.net/burp/documentation
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
