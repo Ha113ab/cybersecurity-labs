@@ -31,3 +31,6 @@ A simple omission — failing to validate and sanitize file path input — creat
 - OWASP — Path Traversal: https://owasp.org/www-community/attacks/Path_Traversal
 - PortSwigger — Directory traversal: https://portswigger.net/web-security/file-path-traversal
 - DVWA: https://github.com/digininja/DVWA
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
