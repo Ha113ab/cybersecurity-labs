@@ -25,3 +25,6 @@ Rainbow tables are exactly why unsalted, fast hashes (MD5, SHA-1, raw SHA-256) a
 
 - Kali Linux documentation: https://www.kali.org/docs/
 - Project RainbowCrack: http://project-rainbowcrack.com
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
