@@ -43,3 +43,6 @@ Password-cracking tools are dual-use, and I treated this project that way. Legit
 
 - Rust programming language: https://www.rust-lang.org
 - `sha2` crate: https://docs.rs/sha2
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
