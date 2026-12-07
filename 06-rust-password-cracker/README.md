@@ -46,3 +46,4 @@ Password-cracking tools are dual-use, and I treated this project that way. Legit
 
 
 **Full document as PDF:** [document.pdf](document.pdf)
+**Lab report as PDF:** [lab-report.pdf](lab-report.pdf)
