@@ -46,3 +46,6 @@ SQL injection remains one of the most damaging web vulnerabilities because a sin
 - OWASP — WebGoat: https://github.com/WebGoat/WebGoat
 - OWASP — SQL Injection Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 - PortSwigger — SQL injection cheat sheet: https://portswigger.net/web-security/sql-injection/cheat-sheet
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
