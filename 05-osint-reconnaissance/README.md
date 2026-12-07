@@ -30,3 +30,6 @@ Reconnaissance is an iterative cycle — automated enumeration, manual verificat
 - Kali Linux documentation: https://www.kali.org/docs/
 - Sublist3r: https://github.com/aboul3la/Sublist3r
 - Certificate Transparency search: https://crt.sh
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
