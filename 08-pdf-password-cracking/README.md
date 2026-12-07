@@ -22,3 +22,6 @@ A PDF password is only as strong as the password itself. Offline attacks face no
 
 - John the Ripper: https://www.openwall.com/john/
 - Kali Linux documentation: https://www.kali.org/docs/
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
